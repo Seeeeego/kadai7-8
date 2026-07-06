@@ -1,21 +1,25 @@
-import './App.css'
-import { books } from './datas/books';
-import ListTemplate from './components/ui/ListTemplate';
+// import './App.css'
+// // import { books } from './datas/books';
+// import StateBasic from './StateBasic';
 
-function App() {
+// export default function App() {
+//   return (
+//     <div style={{ padding: "20px", fontFamily: "sans-serif" }}>
+//       <StateBasic init={0} />
+//     </div>
+//   );
+// }
+
+// import FormCheck from "./FormCheck";
+// import StateNext from "./StateNext";
+import StateTodo from "./StateTodo";
+// import FormList from "./FormList";
+// import FormSlect from "./FormSelect";
+
+export default function App() {
   return (
-    <>
-      <div>
-        <ListTemplate src={books}>
-          {(item) => (
-            <>
-              <dt>{item.title}</dt>
-              <dd>{item.price}円</dd>
-            </>
-          )}
-        </ListTemplate>
-      </div>
-    </>
-  )
+  <>
+  <StateTodo />
+  </>
+  );
 }
-export default App

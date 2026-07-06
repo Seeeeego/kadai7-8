@@ -13,3 +13,11 @@ import {useState} from "react";
         </>
     );
  }
+
+//  const [count, setCount] = useState(0);
+
+// setCount(count +1);
+// setCount(count +1);
+
+// setCount(count => count + 1);
+// setCount(count => count + 1);
