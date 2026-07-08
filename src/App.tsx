@@ -12,14 +12,17 @@
 
 // import FormCheck from "./FormCheck";
 // import StateNext from "./StateNext";
-import StateTodo from "./StateTodo";
+// import FormBasic from "./FormBasic";
+import FormYup from "./FormYup";
+// import FormBasicUseState from "./FormBasicUseState";
+// import StateTodo from "./StateTodo";
 // import FormList from "./FormList";
 // import FormSlect from "./FormSelect";
 
 export default function App() {
   return (
   <>
-  <StateTodo />
+  <FormYup />
   </>
   );
 }
